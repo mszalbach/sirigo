@@ -3,7 +3,7 @@ module github.com/mszalbach/sirigo
 go 1.26.3
 
 require (
-	github.com/alecthomas/chroma/v3 v3.0.0
+	github.com/alecthomas/chroma/v3 v3.1.0
 	github.com/gdamore/tcell/v2 v2.13.10
 	github.com/rivo/tview v0.42.0
 	github.com/stretchr/testify v1.12.1
